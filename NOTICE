@@ -1,0 +1,8 @@
+Qwen3.5-4B
+Copyright Alibaba Cloud (Qwen team).
+Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+
+The file Qwen3.5-4B-Q4_K_M.gguf distributed in the releases of this repository is the Q4_K_M GGUF build
+of Qwen3.5-4B as served by the Ollama registry (qwen3.5:4b), redistributed unmodified and split in two
+parts only to fit GitHub's 2 GiB limit per release file. The GGUF metadata declares general.license =
+apache-2.0.
